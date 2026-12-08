@@ -1,0 +1,40 @@
+{"tag": "push-r25-e1", "script": "wm.py", "args": {"task": "push", "traj": 300, "rand_frac": 0.25, "ens": 1, "ep_set": 0}}
+{"tag": "push-r25-e1-s1", "script": "wm.py", "args": {"task": "push", "traj": 300, "rand_frac": 0.25, "ens": 1, "ep_set": 1}}
+{"tag": "push-r25-e5diag", "script": "wm.py", "args": {"task": "push", "traj": 300, "rand_frac": 0.25, "ens": 5, "diag": 1, "ep_set": 0}}
+{"tag": "push-r25-e5diag-s1", "script": "wm.py", "args": {"task": "push", "traj": 300, "rand_frac": 0.25, "ens": 5, "diag": 1, "ep_set": 1}}
+{"tag": "push-r25-e5p03", "script": "wm.py", "args": {"task": "push", "traj": 300, "rand_frac": 0.25, "ens": 5, "pen": 0.3, "ep_set": 0}}
+{"tag": "push-r25-e5p03-s1", "script": "wm.py", "args": {"task": "push", "traj": 300, "rand_frac": 0.25, "ens": 5, "pen": 0.3, "ep_set": 1}}
+{"tag": "push-r25-e5p05", "script": "wm.py", "args": {"task": "push", "traj": 300, "rand_frac": 0.25, "ens": 5, "pen": 0.5, "ep_set": 0}}
+{"tag": "push-r25-e5p05-s1", "script": "wm.py", "args": {"task": "push", "traj": 300, "rand_frac": 0.25, "ens": 5, "pen": 0.5, "ep_set": 1}}
+{"tag": "push-r25-e5p1", "script": "wm.py", "args": {"task": "push", "traj": 300, "rand_frac": 0.25, "ens": 5, "pen": 1, "ep_set": 0}}
+{"tag": "push-r25-e5p1-s1", "script": "wm.py", "args": {"task": "push", "traj": 300, "rand_frac": 0.25, "ens": 5, "pen": 1, "ep_set": 1}}
+{"tag": "push-r75-e1", "script": "wm.py", "args": {"task": "push", "traj": 300, "rand_frac": 0.75, "ens": 1, "ep_set": 0}}
+{"tag": "push-r75-e1-s1", "script": "wm.py", "args": {"task": "push", "traj": 300, "rand_frac": 0.75, "ens": 1, "ep_set": 1}}
+{"tag": "push-r75-e5diag", "script": "wm.py", "args": {"task": "push", "traj": 300, "rand_frac": 0.75, "ens": 5, "diag": 1, "ep_set": 0}}
+{"tag": "push-r75-e5diag-s1", "script": "wm.py", "args": {"task": "push", "traj": 300, "rand_frac": 0.75, "ens": 5, "diag": 1, "ep_set": 1}}
+{"tag": "push-r75-e5p03", "script": "wm.py", "args": {"task": "push", "traj": 300, "rand_frac": 0.75, "ens": 5, "pen": 0.3, "ep_set": 0}}
+{"tag": "push-r75-e5p03-s1", "script": "wm.py", "args": {"task": "push", "traj": 300, "rand_frac": 0.75, "ens": 5, "pen": 0.3, "ep_set": 1}}
+{"tag": "push-r75-e5p05", "script": "wm.py", "args": {"task": "push", "traj": 300, "rand_frac": 0.75, "ens": 5, "pen": 0.5, "ep_set": 0}}
+{"tag": "push-r75-e5p05-s1", "script": "wm.py", "args": {"task": "push", "traj": 300, "rand_frac": 0.75, "ens": 5, "pen": 0.5, "ep_set": 1}}
+{"tag": "push-r75-e5p1", "script": "wm.py", "args": {"task": "push", "traj": 300, "rand_frac": 0.75, "ens": 5, "pen": 1, "ep_set": 0}}
+{"tag": "push-r75-e5p1-s1", "script": "wm.py", "args": {"task": "push", "traj": 300, "rand_frac": 0.75, "ens": 5, "pen": 1, "ep_set": 1}}
+{"tag": "wind-r25-e1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "rand_frac": 0.25, "ens": 1, "ep_set": 0}}
+{"tag": "wind-r25-e1-s1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "rand_frac": 0.25, "ens": 1, "ep_set": 1}}
+{"tag": "wind-r25-e5diag", "script": "wm.py", "args": {"task": "wind", "traj": 300, "rand_frac": 0.25, "ens": 5, "diag": 1, "ep_set": 0}}
+{"tag": "wind-r25-e5diag-s1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "rand_frac": 0.25, "ens": 5, "diag": 1, "ep_set": 1}}
+{"tag": "wind-r25-e5p03", "script": "wm.py", "args": {"task": "wind", "traj": 300, "rand_frac": 0.25, "ens": 5, "pen": 0.3, "ep_set": 0}}
+{"tag": "wind-r25-e5p03-s1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "rand_frac": 0.25, "ens": 5, "pen": 0.3, "ep_set": 1}}
+{"tag": "wind-r25-e5p05", "script": "wm.py", "args": {"task": "wind", "traj": 300, "rand_frac": 0.25, "ens": 5, "pen": 0.5, "ep_set": 0}}
+{"tag": "wind-r25-e5p05-s1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "rand_frac": 0.25, "ens": 5, "pen": 0.5, "ep_set": 1}}
+{"tag": "wind-r25-e5p1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "rand_frac": 0.25, "ens": 5, "pen": 1, "ep_set": 0}}
+{"tag": "wind-r25-e5p1-s1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "rand_frac": 0.25, "ens": 5, "pen": 1, "ep_set": 1}}
+{"tag": "wind-r75-e1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "rand_frac": 0.75, "ens": 1, "ep_set": 0}}
+{"tag": "wind-r75-e1-s1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "rand_frac": 0.75, "ens": 1, "ep_set": 1}}
+{"tag": "wind-r75-e5diag", "script": "wm.py", "args": {"task": "wind", "traj": 300, "rand_frac": 0.75, "ens": 5, "diag": 1, "ep_set": 0}}
+{"tag": "wind-r75-e5diag-s1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "rand_frac": 0.75, "ens": 5, "diag": 1, "ep_set": 1}}
+{"tag": "wind-r75-e5p03", "script": "wm.py", "args": {"task": "wind", "traj": 300, "rand_frac": 0.75, "ens": 5, "pen": 0.3, "ep_set": 0}}
+{"tag": "wind-r75-e5p03-s1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "rand_frac": 0.75, "ens": 5, "pen": 0.3, "ep_set": 1}}
+{"tag": "wind-r75-e5p05", "script": "wm.py", "args": {"task": "wind", "traj": 300, "rand_frac": 0.75, "ens": 5, "pen": 0.5, "ep_set": 0}}
+{"tag": "wind-r75-e5p05-s1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "rand_frac": 0.75, "ens": 5, "pen": 0.5, "ep_set": 1}}
+{"tag": "wind-r75-e5p1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "rand_frac": 0.75, "ens": 5, "pen": 1, "ep_set": 0}}
+{"tag": "wind-r75-e5p1-s1", "script": "wm.py", "args": {"task": "wind", "traj": 300, "rand_frac": 0.75, "ens": 5, "pen": 1, "ep_set": 1}}

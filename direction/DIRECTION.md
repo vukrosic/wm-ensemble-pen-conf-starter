@@ -1,0 +1,7 @@
+# Research direction
+
+- Question (one sentence): How many ensemble members and how strong a disagreement penalty does model-based planning from logged data need?
+- One-sentence result: A penalty weight of 0.3-1 with two or more members adds 0.06-0.12 success on expert-only logs and nothing or less once a quarter of the log is random actions; on random-only logs it destroys success.
+- Findings (numbers, runs, how they were checked): 324 runs on push and wind, each setting on two disjoint sets of 96 test episodes. Penalty gain over the better of single model and plain ensemble, by random share 0 / 0.25 / 0.5 / 0.75 / 1: push +0.071 / −0.007 / −0.030 / −0.052 / −0.250, wind +0.109 / −0.031 / −0.012 / −0.038 / −0.026. 60 expert trajectories: push +0.122, wind +0.056. Exploitation gap (true minus predicted cost of chosen plan) falls monotonically with weight, 0.072-0.139 → 0.024-0.032 at weight 3, while success peaks at weights 0.1-1. 2, 3, 5 members at weight 0.5 within 0.11 everywhere. Gain holds at 64, 256 and 1,024 plans. 12 runs rerun exactly by `reproduce.sh`.
+- Who it is for (one sentence): Anyone planning with world models learned from fixed logs who must decide whether to train an ensemble and how hard to penalise disagreement.
+- What is not shown yet: CEM/MPPI planners, penalties on the whole path, adaptive weights, larger state spaces and pixel inputs, why the penalty fails on random logs.
